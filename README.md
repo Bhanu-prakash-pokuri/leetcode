@@ -90,6 +90,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -173,6 +174,7 @@
 | [0091-decode-ways](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0127-word-ladder) |
+| [0242-valid-anagram](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0257-binary-tree-paths) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0516-longest-palindromic-subsequence) |
@@ -260,6 +262,7 @@
 | [0088-merge-sorted-array](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0147-insertion-sort-list) |
 | [0169-majority-element](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0242-valid-anagram) |
 | [0435-non-overlapping-intervals](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0455-assign-cookies) |
 | [0721-accounts-merge](https://github.com/Bhanu-prakash-pokuri/leetcode/tree/master/0721-accounts-merge) |
