@@ -5,11 +5,10 @@ class Solution:
         result = 0
         for i in range(len(s)):
             curr=roman[s[i]]
-            next_val=roman[s[i+1]] if i+1 < len(s) else 0
-            
-            if curr<next_val:
+            nex=roman[s[i+1]] if i+1<len(s) else 0
+
+            if curr<nex:
                 result-=curr
             else:
                 result+=curr
-        
         return result
