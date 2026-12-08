@@ -8,5 +8,5 @@ class Solution:
                 a.remove(s[left])
                 left+=1
             a.add(s[right])        
-            max_len=max(max_len,right-left+1)
+            max_len=max_len if max_len>right-left+1 else right-left+1#max(max_len,right-left+1)
         return max_len
